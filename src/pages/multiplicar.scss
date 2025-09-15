@@ -1,0 +1,40 @@
+.conteiner h1{
+    margin-left: 20px;
+}
+.conteiner p{
+    text-align: center;
+    margin-top: 100px;
+}
+.conta {
+    background-color: white;
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+  
+  .conta input {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+  .conta .pin  {
+    text-align: center;
+    font-weight: 500;
+    color: red;
+  }
+  .sub {
+    background-color: #4a6cf7;
+    color: white;
+    border: none;
+    width: 10%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border-radius: 10px;
+  }
+  
